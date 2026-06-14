@@ -24,7 +24,7 @@
         </p>
         <div class="lp-actions">
             <a href="{{ url_for('register') }}" class="lp-btn">Create free account</a>
-            <a href="#" class="lp-btn">See how it works</a>
+            <a href="#" class="lp-btn" id="see-how-btn">See how it works</a>
         </div>
         <div class="lp-dashboard">
             <div class="lp-chrome">
@@ -101,4 +101,52 @@
     </div>
 </section>
 
+<!-- YouTube modal -->
+<div id="video-modal" class="lp-modal-overlay" role="dialog" aria-modal="true" aria-label="How it works video">
+    <div class="lp-modal-box">
+        <button class="lp-modal-close" id="modal-close-btn" aria-label="Close">&times;</button>
+        <div class="lp-modal-video">
+            <iframe id="modal-video"
+                src=""
+                title="How Spendly works"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+<script>
+(function () {
+    var VIDEO_SRC = 'https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1';
+    var overlay   = document.getElementById('video-modal');
+    var iframe    = document.getElementById('modal-video');
+
+    function openModal(e) {
+        e.preventDefault();
+        iframe.src = VIDEO_SRC;
+        overlay.classList.add('lp-modal-open');
+    }
+
+    function closeModal() {
+        overlay.classList.remove('lp-modal-open');
+        iframe.src = '';
+    }
+
+    document.getElementById('see-how-btn').addEventListener('click', openModal);
+    document.getElementById('modal-close-btn').addEventListener('click', closeModal);
+
+    overlay.addEventListener('click', function (e) {
+        if (e.target === overlay) closeModal();
+    });
+
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeModal();
+    });
+}());
+</script>
 {% endblock %}

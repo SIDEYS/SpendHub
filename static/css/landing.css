@@ -193,3 +193,59 @@
 .lp-bar-food   { background: #f59e0b; }
 .lp-bar-travel { background: #3b82f6; }
 .lp-bar-bills  { background: #7c3aed; }
+
+/* Modal */
+.lp-modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+.lp-modal-overlay.lp-modal-open {
+    display: flex;
+}
+
+.lp-modal-box {
+    background: #0f0f0f;
+    border-radius: 14px;
+    width: 100%;
+    max-width: 800px;
+    position: relative;
+    overflow: hidden;
+}
+
+.lp-modal-close {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.9rem;
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 1.75rem;
+    line-height: 1;
+    cursor: pointer;
+    z-index: 10;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+.lp-modal-close:hover { opacity: 1; }
+
+.lp-modal-video {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 */
+    height: 0;
+}
+
+.lp-modal-video iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
