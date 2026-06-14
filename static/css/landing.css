@@ -1,0 +1,195 @@
+/* Hero — centered layout matching mockup */
+
+.lp-hero {
+    background: #ffffff;
+    padding: 4rem 2rem 0;
+    text-align: center;
+}
+
+.lp-hero-inner {
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+/* Badge */
+.lp-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #edf7f0;
+    color: #1a472a;
+    font-size: 0.82rem;
+    font-weight: 500;
+    padding: 0.35rem 1rem;
+    border-radius: 999px;
+    border: 1px solid #c3e6cb;
+    margin-bottom: 1.75rem;
+}
+
+.lp-badge-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #1a472a;
+    flex-shrink: 0;
+}
+
+/* Title */
+.lp-title {
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-size: clamp(2.6rem, 5.5vw, 4rem);
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    color: #0f0f0f;
+    margin-bottom: 1.25rem;
+}
+
+.lp-title-accent {
+    color: #1a472a;
+    display: block;
+}
+
+/* Subtitle */
+.lp-subtitle {
+    font-size: 1rem;
+    color: #6b6b6b;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+}
+
+/* Buttons */
+.lp-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 3.5rem;
+}
+
+.lp-btn {
+    display: inline-block;
+    background: #0f0f0f;
+    color: #ffffff;
+    padding: 0.8rem 1.75rem;
+    border-radius: 10px;
+    font-family: 'DM Sans', system-ui, sans-serif;
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.lp-btn:hover { background: #1a472a; }
+
+/* Dashboard mock card */
+.lp-dashboard {
+    background: #f4f3f0;
+    border: 1px solid #e4e1da;
+    border-radius: 16px 16px 0 0;
+    padding: 1.25rem 1.25rem 0;
+    text-align: left;
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+/* Mac chrome dots */
+.lp-chrome {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 1rem;
+}
+
+.lp-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.lp-dot-red    { background: #ff5f57; }
+.lp-dot-yellow { background: #febc2e; }
+.lp-dot-green  { background: #28c840; }
+
+/* Stat cards row */
+.lp-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.lp-stat {
+    background: #ffffff;
+    border: 1px solid #e8e5de;
+    border-radius: 10px;
+    padding: 1rem 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.lp-stat-label {
+    font-size: 0.75rem;
+    color: #9a9a9a;
+    font-weight: 500;
+}
+
+.lp-stat-value {
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-size: 1.5rem;
+    color: #0f0f0f;
+    line-height: 1.2;
+}
+
+.lp-stat-plain {
+    font-family: 'DM Sans', system-ui, sans-serif;
+    font-weight: 600;
+    font-size: 1.6rem;
+}
+
+.lp-stat-sub {
+    font-size: 0.75rem;
+    color: #9a9a9a;
+    font-weight: 500;
+}
+
+.lp-sub-danger { color: #c0392b; }
+.lp-sub-good   { color: #1a472a; }
+
+/* Bar chart */
+.lp-bars {
+    background: #ffffff;
+    border: 1px solid #e8e5de;
+    border-radius: 10px 10px 0 0;
+    padding: 1.1rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.lp-bar-row {
+    display: grid;
+    grid-template-columns: 52px 1fr;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.lp-bar-cat {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #2d2d2d;
+}
+
+.lp-bar-track {
+    height: 8px;
+    background: #eeebe4;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.lp-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+}
+
+.lp-bar-food   { background: #f59e0b; }
+.lp-bar-travel { background: #3b82f6; }
+.lp-bar-bills  { background: #7c3aed; }
